@@ -1,7 +1,5 @@
 ### Before Demo
 
-***
-
 * ft.get_public_resources() && get_public_resource_names() 
 * * get_identity_by_name()
 * * config.public_identity
