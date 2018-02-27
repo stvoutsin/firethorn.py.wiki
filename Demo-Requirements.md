@@ -28,8 +28,7 @@
 * Table.get_column_by_name()
 
 * Import_schema -> Add_schema
-
-
+* Add a MAX limit to as_astropy method (LIMIT flag, optional,defaults to true)
 
 * Setup Firethorn Chain with latest version
 * Write/Run Python script to setup OSA resource
