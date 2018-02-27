@@ -1,5 +1,6 @@
 ### Before Demo
 
+* Rename Workspace -> Resource
 * ft.get_public_resources() && get_public_resource_names() 
 * * get_identity_by_name()
 * * config.public_identity
@@ -16,6 +17,17 @@
 * get_my_workspace_by_name() 
 * * Check if implemented on Server-side
 * * Implement python method
+
+* Resource.get_schemas() & get_schema_names()
+* Resource.get_schema_by_name()
+
+* Schema.get_tables() & get_table_names()
+* Schema.get_table_by_name()
+
+* Table.get_columns() & get_column_names()
+* Table.get_column_by_name()
+
+* Import_schema -> Add_schema
 
 
 
