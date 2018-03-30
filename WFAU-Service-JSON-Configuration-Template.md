@@ -22,7 +22,7 @@ AdqlResources:[{
                              "tableid": "atlasSource"
                          }
         } ]
-
+    } 
 ],
 "JdbcResources": [{
                  "name" : "OSA JDBC"
