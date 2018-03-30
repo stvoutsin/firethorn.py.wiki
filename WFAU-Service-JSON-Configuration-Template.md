@@ -2,17 +2,30 @@
 
 {
 "name": "OSA",
-"Data": [
+"Data": {
+        "Schemas": [
             {
-                jdbcschema: "ATLASDR1.dbo",
-                adqlschema: "ATLASDR1",
-                metadata {
-                    metadoc: "https://github.com/wfau/metadata/blob/master/metadocs/ATLASDR1_TablesSchema.xml",
-                    catalog: "ATLASDR1"
+                "jdbcschema": "ATLASDR1.dbo",
+                "adqlschema": "ATLASDR1",
+                "metadata" {
+                    "metadoc": "https://github.com/wfau/metadata/blob/master/metadocs/ATLASDR1_TablesSchema.xml",
+                    "catalog": "ATLASDR1"
              }
-     
+        ],
+        "Tables" : [
+                     {
+                         jdbctable: "ATLASDR1.dbo.atlasSource",
+                         adqltable: "ATLASDR1.sources",
+                         metadata {
+                             metadoc: 
+                               
+    "https://github.com/wfau/metadata/blob/master/metadocs/ATLASDR1_TablesSchema.xml",
+                             catalog: "ATLASDR1"
+                        tableid: "atlasSource"
+                     }
+        ]
 
-],
+},
 "JdbcResource": {
                  "datahost": "",
                  "datadata": "ATLASDR1",
