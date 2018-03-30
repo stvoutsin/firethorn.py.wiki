@@ -1,6 +1,7 @@
 ```json
 
 "AdqlResources":[{
+       "id": "vie0DohJ",
        "name": "OSA",
        "Schemas": [
             {
@@ -24,6 +25,7 @@
    
 }],
 "JdbcResources": [{
+                 "id": "avASDeA0",
                  "name" : "OSA JDBC",
                  "datahost": "",
                  "datadata": "ATLASDR1",
