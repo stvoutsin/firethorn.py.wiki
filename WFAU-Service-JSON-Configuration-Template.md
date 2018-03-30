@@ -7,7 +7,7 @@
             {
                 "jdbcschema": "ATLASDR1.dbo",
                 "adqlschema": "ATLASDR1",
-                "metadata" {
+                "metadata": {
                     "metadoc": "https://github.com/wfau/metadata/blob/master/metadocs/ATLASDR1_TablesSchema.xml",
                     "catalog": "ATLASDR1"
              }
@@ -16,7 +16,7 @@
                      {
                          "jdbctable": "ATLASDR1.dbo.atlasSource",
                          "adqltable": "ATLASDR1.sources",
-                         "metadata" {
+                         "metadata": {
                              "metadoc": 
                                
     "https://github.com/wfau/metadata/blob/master/metadocs/ATLASDR1_TablesSchema.xml",
