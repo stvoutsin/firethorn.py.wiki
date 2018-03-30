@@ -2,13 +2,15 @@
 
 {
 "name": "OSA",
-"Databases": [
-             {
-                 "name": "ATLASDR1"
-             },
-             { 
-                 "name": "ATLASDR3"
+"Data": [
+            {
+                jdbcschema: "ATLASDR1.dbo",
+                adqlschema: "ATLASDR1",
+                metadata {
+                    metadoc: "https://github.com/wfau/metadata/blob/master/metadocs/ATLASDR1_TablesSchema.xml",
+                    catalog: "ATLASDR1"
              }
+     
 
 ],
 "JdbcResource": {
