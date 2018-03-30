@@ -20,7 +20,7 @@
                              "metadoc": 
                                
     "https://github.com/wfau/metadata/blob/master/metadocs/ATLASDR1_TablesSchema.xml",
-                             "catalog": "ATLASDR1"
+                             "catalog": "ATLASDR1",
                         "tableid": "atlasSource"
                      }
         ]
