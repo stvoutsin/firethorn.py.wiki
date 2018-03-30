@@ -1,6 +1,6 @@
 ```json
 
-Resources:[{
+AdqlResources:[{
     "name": "OSA",
     "Data": {
         "Schemas": [
@@ -23,8 +23,8 @@ Resources:[{
                          }
         } ]
 
-},
-"JdbcResource": {
+}],
+"JdbcResources": [{
                  "datahost": "",
                  "datadata": "ATLASDR1",
                  "datauser": "",
@@ -32,7 +32,10 @@ Resources:[{
                  "datacatalog": "*",
                  "datatype": "mssql",
                  "driver": "net.sourceforge.jtds.jdbc.Driver"
-},
+}],
+"IvoaResources": [{
+               
+}],
 "Metadata": {
                  "host": "bethany",
                  "database": "postgres",
