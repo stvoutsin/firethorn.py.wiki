@@ -23,8 +23,9 @@ AdqlResources:[{
                          }
         } ]
 
-}],
+],
 "JdbcResources": [{
+                 "name" : "OSA JDBC"
                  "datahost": "",
                  "datadata": "ATLASDR1",
                  "datauser": "",
@@ -36,13 +37,6 @@ AdqlResources:[{
 "IvoaResources": [{
                
 }],
-"Metadata": {
-                 "host": "bethany",
-                 "database": "postgres",
-                 "user": "",
-                 "pass": "",
-                 "url": "jdbc:postgresql://bethany/postgres",
-                 "driver": "org.postgresql.Driver"
-}
+
 }]
 ```
