@@ -1,8 +1,8 @@
 ```json
 
 AdqlResources:[{
-    "name": "OSA",
-     "Schemas": [
+       "name": "OSA",
+       "Schemas": [
             {
                 "jdbcschema": "ATLASDR1.dbo",
                 "adqlschema": "ATLASDR1",
@@ -24,7 +24,7 @@ AdqlResources:[{
    
 }],
 "JdbcResources": [{
-                 "name" : "OSA JDBC"
+                 "name" : "OSA JDBC",
                  "datahost": "",
                  "datadata": "ATLASDR1",
                  "datauser": "",
