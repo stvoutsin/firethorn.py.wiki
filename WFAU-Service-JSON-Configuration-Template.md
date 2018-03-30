@@ -1,6 +1,6 @@
 ```json
 
-AdqlResources:[{
+"AdqlResources":[{
        "name": "OSA",
        "Schemas": [
             {
