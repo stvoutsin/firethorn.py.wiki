@@ -23,7 +23,7 @@ AdqlResources:[{
                          }
         } ]
     } 
-],
+}],
 "JdbcResources": [{
                  "name" : "OSA JDBC"
                  "datahost": "",
