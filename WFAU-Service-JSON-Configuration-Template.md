@@ -1,8 +1,8 @@
 ```json
 
-{
-"name": "OSA",
-"Data": {
+Resources:[{
+    "name": "OSA",
+    "Data": {
         "Schemas": [
             {
                 "jdbcschema": "ATLASDR1.dbo",
@@ -41,5 +41,5 @@
                  "url": "jdbc:postgresql://bethany/postgres",
                  "driver": "org.postgresql.Driver"
 }
-}
+}]
 ```
