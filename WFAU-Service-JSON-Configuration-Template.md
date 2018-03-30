@@ -2,8 +2,7 @@
 
 AdqlResources:[{
     "name": "OSA",
-    "Data": {
-        "Schemas": [
+     "Schemas": [
             {
                 "jdbcschema": "ATLASDR1.dbo",
                 "adqlschema": "ATLASDR1",
@@ -22,7 +21,7 @@ AdqlResources:[{
                              "tableid": "atlasSource"
                          }
         } ]
-    } 
+   
 }],
 "JdbcResources": [{
                  "name" : "OSA JDBC"
